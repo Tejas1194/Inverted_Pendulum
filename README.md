@@ -10,7 +10,7 @@ It was my second B.Tech project at IIT Bombay (ME 496, 2026), guided by Prof. Vi
 - Recovers from pushes of about 15-20°. Beyond that, the motors cannot overcome gravity.
 - Cuts the motors automatically if it tilts more than 45° from the target.
 
-It took four hardware versions to get there. `Report.pdf` explains what failed in each one.
+It took four hardware versions to get there. `docs/report.pdf` explains what failed in each one.
 
 ## How it works
 
@@ -20,15 +20,15 @@ It took four hardware versions to get there. `Report.pdf` explains what failed i
 
 ## Run it
 
-- **Simulation:** open `sim_inverted_pen_v1.m` in MATLAB and run it. It applies a random push every 5 seconds and plots the angle, controller output and motor torques.
-- **Hardware:** upload `Arduino_final.ino` to an Arduino Uno with an MPU6050-compatible IMU at address 0x68 and an L298N motor driver.
+- **Simulation:** open `simulation/sim_inverted_pendulum.m` in MATLAB and run it. It applies a random push every 5 seconds and plots the angle, controller output and motor torques.
+- **Hardware:** upload `arduino/inverted_pendulum/inverted_pendulum.ino` to an Arduino Uno with an MPU6050-compatible IMU at address 0x68 and an L298N motor driver.
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `Arduino_final.ino` | Controller that runs on the hardware |
-| `sim_inverted_pen_v1.m` | MATLAB simulation |
-| `*.SLDPRT`, `Assem1.*` | SolidWorks parts, assembly and drawing |
-| `Report.pdf` | Full write-up |
-| `params.m`, `dynamics.m`, `control_law.m` | Swing-up model from my [quadcopter-pendulum project](https://github.com/Tejas1194/Drone_Pendulum); not used by the simulation above |
+| `arduino/` | Controller that runs on the hardware |
+| `simulation/` | MATLAB simulation |
+| `cad/` | SolidWorks parts, assembly and drawing |
+| `docs/report.pdf` | Full write-up |
+| `early_version/` | Swing-up model from my [quadcopter-pendulum project](https://github.com/Tejas1194/Drone_Pendulum); not used by the simulation above |
